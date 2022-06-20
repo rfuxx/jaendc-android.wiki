@@ -1,3 +1,3 @@
 JaeNDC does not query, use or handle any personal data.
 
-It only calculates exposure times based on a base exposure and your ND filter list. Nothing personal about it.
+It only calculates exposure times based on a base exposure and an ND filter list, which you can edit. Nothing personal about it.
